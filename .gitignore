@@ -1,0 +1,14 @@
+﻿.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# dikirim lewat zip
+hasil_finetuning_v2b/
+lapangan/
+
+# tidak dipakai
+models/
+hasil_finetuning/
+hasil_finetuning_v2/
+
+aplikasi/frontend.zip

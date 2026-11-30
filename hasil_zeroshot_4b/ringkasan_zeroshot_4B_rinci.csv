@@ -1,0 +1,3 @@
+model,test,n,akurasi,macro_f1,tidak_valid
+Qwen3.5-4B zero-shot prompt rinci,test_roboflow,185,0.3243,0.2303,0
+Qwen3.5-4B zero-shot prompt rinci,test_lapangan,218,0.4128,0.1941,0
